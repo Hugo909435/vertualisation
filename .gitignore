@@ -1,0 +1,14 @@
+# Packer output directories
+output-debian12/
+output-windows2022/
+
+# Fichiers .box générés (trop lourds pour Git)
+*.box
+
+# Logs Packer
+packer_cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
